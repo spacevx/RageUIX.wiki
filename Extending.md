@@ -71,7 +71,7 @@ local pistol = menu:addPriceItem({ label = "Pistol", price = 500 })
 pistol:setPrice(450)
 ```
 
-Override these hooks rather than `render`.
+Override these hooks rather than `render`. To pick colours of your own, `self:darkContent(selected)` tells whether the row needs dark content, which `labelStyle` and `rightStyle` already follow.
 
 | Hook | Called |
 |---|---|

@@ -35,9 +35,25 @@ Every item accepts these options.
 | `setRightLabel(text)` | Text on the right, `nil` removes it |
 | `setEnabled(enabled)` | Enables or disables the item |
 | `setBadges(left, right)` | Both badges |
+| `setBackgroundColor(color)`, `setHighlightColor(color)` | Colours of the row, `nil` removes them |
 | `add<Panel>(options)`, `addPanel(panel)` | Panels, see [[Panels and Windows]] |
 
 Setters return the item, so calls can be chained.
+
+## Colours
+
+![Coloured items](images/colors.png)
+
+```lua
+local purple = RageUIX.Color.new(93, 63, 211)
+local lilac = RageUIX.Color.new(180, 160, 255)
+local yellow = RageUIX.Color.new(240, 200, 50)
+
+menu:addButton({ label = "Colored button", backgroundColor = purple, highlightColor = lilac })
+menu:addList({ label = "Fruit", items = { "Banana", "Lemon" }, backgroundColor = yellow })
+```
+
+Text, arrows, badges and check boxes turn dark on a light colour and stay white on a dark one. The limit is `RageUIX.Settings.items.base.darkTextLuminance`, `150` out of `255`. Without `highlightColor`, the selected row keeps the white highlight.
 
 ## Button
 
