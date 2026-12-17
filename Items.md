@@ -41,7 +41,7 @@ Setters return the item, so calls can be chained.
 
 ## Button
 
-![Buttons: submenu arrows, disabled, centered with a badge](images/buttons.png)
+![Centered button](images/buttons.png)
 
 ```lua
 menu:addButton({ label = "Start the mission", centered = true })
@@ -113,6 +113,10 @@ menu:addSlider({ label = "Volume", value = 5, max = 10, divider = true })
 
 ![Slider progress](images/slider-progress.png)
 
+```lua
+menu:addSliderProgress({ label = "Volume", value = 5, max = 10 })
+```
+
 ## Progress
 
 ![Progress](images/progress.png)
@@ -162,7 +166,7 @@ menu:addSeparator({ label = "Weapons" })
 
 ## Badges
 
-![Badges: Tick, Lock and Alert](images/badges.png)
+![Crown badge](images/badges.png)
 
 Badges are icons drawn on the left or the right of an item.
 

@@ -2,7 +2,7 @@
 
 Native GTA V menus for the [LS:MP](https://lsmp.gg) platform.
 
-![A RageUIX menu](images/menu.png)
+![Shop menu](images/home.png)
 
 ```lua
 local menu = RageUIX.Menu.new({ title = "Shop", subtitle = "~b~WELCOME" })

@@ -34,7 +34,7 @@ local panel = item:addColourPanel({
 
 ### Grid panel
 
-![Grid panel](images/grid-panel.png) ![Horizontal grid panel](images/horizontal-grid-panel.png)
+![Grid panel](images/grid-panel.png)
 
 ```lua
 item:addGridPanel({
@@ -51,6 +51,12 @@ item:addGridPanel({
 | `onChange(panel, x, y, characterX, characterY)` | `x` and `y` go from 0 to 1, `characterX` and `characterY` from -1 to 1, the range of face features |
 
 `setPosition(x, y)` moves the point and fires `onChange`. The horizontal and vertical grids need the `RageUI` texture dictionary, see [[Installation]].
+
+![Horizontal grid panel](images/horizontal-grid-panel.png)
+
+```lua
+item:addGridPanel({ axis = "horizontal", labels = { left = "Narrow", right = "Wide" } })
+```
 
 ### Percentage panel
 
