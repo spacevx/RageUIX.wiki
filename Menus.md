@@ -29,7 +29,7 @@ A submenu inherits every option of its parent except the callbacks. `display` is
 | `bannerDictionary`, `bannerTexture` | `commonmenu`, `interaction_bgd` | Banner sprite |
 | `bannerColor` | none | A plain `RageUIX.Color` banner instead of the sprite |
 | `bannerTint` | none | Colour applied to the banner sprite |
-| `glare` | `false` | The animated glare of GTA Online menus |
+| `glare` | `false` | Animated glare on the banner |
 | `onOpen(menu)` | none | Called when the menu starts being shown |
 | `onClose(menu)` | none | Called when the menu stops being shown |
 | `onIndexChange(menu, index)` | none | Called when the selected item changes |
@@ -89,7 +89,7 @@ menu:removeInstructionalButton(hint)
 
 ## Position on screen
 
-Sizes and offsets are pixels of a 1920×1080 screen at 16:9. RageUIX places them the way the game places its own HUD: the menu keeps its proportions on any aspect ratio (narrower on 21:9, wider on 4:3, never stretched), stays in the central 16:9 area of super wide screens, and sits on the edge of the safe zone that `align` selects. Mouse hit testing follows the same layout.
+Sizes and offsets are pixels of a 1920×1080 screen. The menu keeps its proportions on any aspect ratio and sits on the safe zone edge chosen by `align`.
 
 ```lua
 local menu = RageUIX.Menu.new({ title = "Radio", align = "right", x = -20 })

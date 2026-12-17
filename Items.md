@@ -122,7 +122,7 @@ menu:addProgress({ label = "Progress", value = 4, max = 10, counter = true })
 
 ## Heritage slider
 
-The resemblance slider of the character creator, from 0 to 10 in steps of 0.1.
+A slider from 0 to 10 in steps of 0.1.
 
 ```lua
 menu:addHeritageSlider({ label = "Resemblance", value = 5, onChange = function(item, percent, value) end })

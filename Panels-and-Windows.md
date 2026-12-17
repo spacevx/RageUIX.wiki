@@ -2,7 +2,7 @@
 
 ## Panels
 
-A panel belongs to an item and is drawn under the menu while that item is selected. Panels are driven by the mouse, as in GTA Online, so enable `mouse` on the menu. To drive a panel from the keyboard, pair it with a list and call the panel's setter from the list's `onChange`.
+A panel belongs to an item and is drawn under the menu while that item is selected. Panels are driven by the mouse, so enable `mouse` on the menu. To drive a panel from the keyboard, pair it with a list and call the panel's setter from the list's `onChange`.
 
 ```lua
 local hair = menu:addList({ label = "Hair colour", items = { 1, 2, 3 } })
@@ -23,7 +23,7 @@ local panel = item:addColourPanel({
 
 | Option | Meaning |
 |---|---|
-| `title` | Shown with the position, as in `Hair (12 of 64)` |
+| `title` | Shown with the position: `Hair (12 of 64)` |
 | `colors` | A list of `RageUIX.Color`, required. `RageUIX.Palettes.hair` holds the 64 hair colours |
 | `index` | Initial colour, `1` by default |
 | `onChange(panel, index, color)` | Called when the colour changes |
@@ -65,7 +65,7 @@ item:addPercentagePanel({ header = "Opacity", value = 0.5, onChange = function(p
 
 ### Statistics panel
 
-Read only bars, like the vehicle stats of a shop.
+Read only bars.
 
 ```lua
 local stats = item:addStatisticsPanel({ stats = { { label = "Speed", value = 0.8 }, { label = "Braking", value = 0.3 } } })
@@ -83,7 +83,7 @@ A window is drawn between the subtitle and the items. A menu has at most one, se
 
 ### Heritage window
 
-The parents' portraits of the character creator.
+Portraits of two parents.
 
 ```lua
 local parents = RageUIX.HeritageWindow.new({ mum = 0, dad = 0 })
