@@ -41,6 +41,8 @@ Setters return the item, so calls can be chained.
 
 ## Button
 
+![Buttons: submenu arrows, disabled, centered with a badge](images/buttons.png)
+
 ```lua
 menu:addButton({ label = "Start the mission", centered = true })
 ```
@@ -50,6 +52,8 @@ menu:addButton({ label = "Start the mission", centered = true })
 | `centered` | Draws the label in the middle of the row |
 
 ## Checkbox
+
+![Checkbox](images/checkbox.png)
 
 ```lua
 menu:addCheckbox({ label = "Armour", checked = false, onChange = function(item, checked) end })
@@ -64,6 +68,8 @@ menu:addCheckbox({ label = "Armour", checked = false, onChange = function(item, 
 `setChecked(checked)` changes the state and fires `onChange`.
 
 ## List
+
+![List](images/list.png)
 
 ```lua
 menu:addList({
@@ -88,6 +94,8 @@ menu:addList({
 
 ## Slider
 
+![Slider](images/slider.png)
+
 ```lua
 menu:addSlider({ label = "Volume", value = 5, max = 10, divider = true })
 ```
@@ -103,7 +111,11 @@ menu:addSlider({ label = "Volume", value = 5, max = 10, divider = true })
 
 `addSliderProgress` is a slider drawn as a filled bar. It also takes `progressColor` and `trackColor`.
 
+![Slider progress](images/slider-progress.png)
+
 ## Progress
+
+![Progress](images/progress.png)
 
 A bar the player fills with left, right or a click.
 
@@ -122,6 +134,8 @@ menu:addProgress({ label = "Progress", value = 4, max = 10, counter = true })
 
 ## Heritage slider
 
+![Heritage slider](images/heritage-slider.png)
+
 A slider from 0 to 10 in steps of 0.1.
 
 ```lua
@@ -137,6 +151,8 @@ menu:addHeritageSlider({ label = "Resemblance", value = 5, onChange = function(i
 
 ## Separator
 
+![Separator](images/separator.png)
+
 A title row that navigation skips.
 
 ```lua
@@ -145,6 +161,8 @@ menu:addSeparator({ label = "Weapons" })
 ```
 
 ## Badges
+
+![Badges: Tick, Lock and Alert](images/badges.png)
 
 Badges are icons drawn on the left or the right of an item.
 

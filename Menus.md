@@ -2,6 +2,8 @@
 
 ## Creating a menu
 
+![A menu](images/menu.png)
+
 ```lua
 local menu = RageUIX.Menu.new({ title = "Garage", subtitle = "~b~YOUR VEHICLES", mouse = true })
 local tuning = menu:createSubMenu({ subtitle = "~b~TUNING" })

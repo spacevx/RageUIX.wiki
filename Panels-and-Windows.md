@@ -13,6 +13,8 @@ Every panel accepts `visible` (`true` by default) and has `setVisible(visible)`.
 
 ### Colour panel
 
+![Colour panel](images/colour-panel.png)
+
 ```lua
 local panel = item:addColourPanel({
     title = "Hair",
@@ -32,6 +34,8 @@ local panel = item:addColourPanel({
 
 ### Grid panel
 
+![Grid panel](images/grid-panel.png) ![Horizontal grid panel](images/horizontal-grid-panel.png)
+
 ```lua
 item:addGridPanel({
     labels = { top = "Up", bottom = "Down", left = "Left", right = "Right" },
@@ -50,6 +54,8 @@ item:addGridPanel({
 
 ### Percentage panel
 
+![Percentage panel](images/percentage-panel.png)
+
 ```lua
 item:addPercentagePanel({ header = "Opacity", value = 0.5, onChange = function(panel, value) end })
 ```
@@ -64,6 +70,8 @@ item:addPercentagePanel({ header = "Opacity", value = 0.5, onChange = function(p
 `setValue(value)` clamps the value and fires `onChange`.
 
 ### Statistics panel
+
+![Statistics panel](images/statistics-panel.png)
 
 Read only bars.
 
@@ -82,6 +90,8 @@ stats:setStat(2, 0.5)
 A window is drawn between the subtitle and the items. A menu has at most one, set with `menu:setWindow(window)` and removed with `menu:setWindow(nil)`.
 
 ### Heritage window
+
+![Heritage window](images/heritage-window.png)
 
 Portraits of two parents.
 
