@@ -10,7 +10,7 @@ RageUIX can be used in two ways. Both run the library inside your resource's own
 
 ## As a dependency
 
-Put the `rageuix` folder in your server's `resources/` folder. It runs nothing by itself: it exports its files to the resources that depend on it, and streams the one texture dictionary the game lacks.
+Put the `rageuix` folder in your server's `resources/` folder. It runs nothing by itself: it exports its files to the resources that depend on it, and streams two texture dictionaries: one the game lacks, one for the [[Themes]].
 
 Declare the dependency and load the library before your own scripts:
 
@@ -32,7 +32,7 @@ A resource that does not declare the dependency cannot load the files: `require`
 
 ## Embedded copy
 
-Copy `src/` into your resource (here as `rageuix/`) and `stream/RageUI.ytd` into your `stream/` folder. The library files must be packaged with `files`, so that `init.lua` can load them:
+Copy `src/` into your resource (here as `rageuix/`) and the files of `stream/` into your own `stream/` folder. The library files must be packaged with `files`, so that `init.lua` can load them:
 
 ```json
 {
@@ -42,7 +42,7 @@ Copy `src/` into your resource (here as `rageuix/`) and `stream/RageUI.ytd` into
 }
 ```
 
-`stream/RageUI.ytd` is only needed by the horizontal and vertical grid panels.
+`stream/RageUI.ytd` is only needed by the horizontal and vertical grid panels, and `stream/rageuix_themes.ytd` by the example themes and `RageUIX.Paint`. With the `native` theme only, you can leave the second one out.
 
 ## Good to know
 

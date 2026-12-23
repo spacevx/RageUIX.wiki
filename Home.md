@@ -26,6 +26,7 @@ lsmp.registerCommand("shop", {}, function() menu:toggle() end)
 | [[Menus]] | Creating menus and submenus, every option and method, position on screen |
 | [[Items]] | Buttons, checkboxes, lists, sliders, progress bars, separators and badges |
 | [[Panels and Windows]] | Colour, grid, percentage and statistics panels, the heritage window |
+| [[Themes]] | Changing the look of a menu, the example themes, making your own with animations |
 | [[Callbacks]] | How callbacks run, waiting, errors and order |
 | [[Draw Cache]] | When a menu is drawn again, and when you must ask for it |
 | [[Extending]] | Your own items, panels, menu sections and menu classes |

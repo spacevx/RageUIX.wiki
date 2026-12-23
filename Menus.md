@@ -22,6 +22,7 @@ A submenu inherits every option of its parent except the callbacks. `display` is
 | `subtitle` | `""` | Text of the black bar under the banner, shown in capitals with its colour codes kept |
 | `x`, `y` | `0`, `0` | Offset of the menu, in pixels of a 1920×1080 screen |
 | `align` | `"left"` | Horizontal anchor: `"left"`, `"center"` or `"right"` |
+| `theme` | `"native"` | Look of the menu, see [[Themes]] |
 | `widthOffset` | `0` | Extra width added to the default 431 pixels |
 | `safezone` | `true` | Keep the menu inside the game's safe zone |
 | `mouse` | `false` | Show the cursor and accept clicks |
@@ -75,6 +76,7 @@ Every setter returns the menu, so calls can be chained.
 | `setTitle(title)`, `setSubtitle(subtitle)` | Banner and subtitle text |
 | `setPageCounter(text)` | Replaces the `2 / 10` counter, `nil` restores it |
 | `setPosition(x, y)`, `setAlign(align)`, `setWidthOffset(offset)` | Position and width |
+| `setTheme(name)` | Look of the menu, see [[Themes]] |
 | `setPageSize(size)` | Items shown at once |
 | `setBannerSprite(dictionary, texture)`, `setBannerColor(color)`, `setBannerTint(color)` | Banner |
 | `setDisplay(key, enabled)` | One of the `display` keys |

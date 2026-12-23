@@ -2,6 +2,8 @@
 
 An open menu draws itself once, records what it drew, and replays the recording every frame while nothing changes. An idle menu costs about half as much as a menu drawn in full.
 
+The animated layers of a [theme](Themes) are the exception: they are drawn on every frame, over the recording of the rest.
+
 ## When a menu is drawn again
 
 RageUIX draws the menu again by itself after any of these.

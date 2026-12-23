@@ -7,6 +7,7 @@
 * [[Panels and Windows]]
 
 **Going further**
+* [[Themes]]
 * [[Callbacks]]
 * [[Draw Cache]]
 * [[Extending]]
